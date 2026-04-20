@@ -2,7 +2,7 @@ import { motion, useScroll, useTransform } from 'framer-motion'
 import { useRef } from 'react'
 import { IMG } from '../../data/images'
 
-const title = 'DAR SUSHII'
+const title = 'SUSHI TORI'
 
 export default function Hero() {
   const ref = useRef(null)
@@ -30,9 +30,9 @@ export default function Hero() {
         style={{ opacity: fade }}
         className="absolute top-28 md:top-24 left-0 right-0 flex items-center justify-between px-6 md:px-10 text-[10px] tracking-widest2 uppercase text-bone-50/60"
       >
-        <span>Nº 001 · Traiteur</span>
-        <span className="hidden md:block">48°55′ N · 06°05′ E</span>
-        <span>MMXXV</span>
+        <span>Nº 001 · Restaurant</span>
+        <span className="hidden md:block">8 place de l'Hôtel de Ville · Noailles</span>
+        <span>60430</span>
       </motion.div>
 
       {/* center composition */}
@@ -43,10 +43,13 @@ export default function Hero() {
           transition={{ delay: 2.6, duration: 1, ease: [0.22, 1, 0.36, 1] }}
           className="relative"
         >
-          <div className="absolute -top-10 left-1/2 -translate-x-1/2 flex items-center gap-3">
-            <span className="h-px w-10 bg-gold-500/70" />
-            <span className="font-jp text-xs tracking-[0.3em] text-gold-300 uppercase">極上</span>
-            <span className="h-px w-10 bg-gold-500/70" />
+          <div className="absolute -top-16 md:-top-20 left-1/2 -translate-x-1/2 flex flex-col items-center gap-4">
+            <img src="/logo.jpg" alt="Sushi Tori" className="w-16 h-16 md:w-20 md:h-20 object-contain rounded-full ring-1 ring-gold-500/60 shadow-[0_0_60px_-10px_rgba(197,16,131,0.85)]" />
+            <div className="flex items-center gap-3">
+              <span className="h-px w-10 bg-gold-500/70" />
+              <span className="font-jp text-xs tracking-[0.3em] text-gold-300 uppercase">鳥</span>
+              <span className="h-px w-10 bg-gold-500/70" />
+            </div>
           </div>
         </motion.div>
 
@@ -79,7 +82,7 @@ export default function Hero() {
           className="mt-8 flex items-center justify-center gap-4 text-[13px] md:text-sm tracking-widest2 uppercase text-bone-100/80"
         >
           <span className="gold-text font-display italic normal-case tracking-tight text-lg">L'art</span>
-          <span>du sushi</span>
+          <span>du sushi · Noailles</span>
           <span aria-hidden>🥢</span>
         </motion.p>
 
@@ -111,7 +114,7 @@ export default function Hero() {
       >
         <span className="h-16 w-px bg-bone-50/30" />
         <span style={{ writingMode: 'vertical-rl' }} className="rotate-180">
-          Omakase &nbsp;·&nbsp; Event &nbsp;·&nbsp; Lorraine
+          Sur place &nbsp;·&nbsp; À emporter &nbsp;·&nbsp; Noailles 60430
         </span>
       </motion.div>
 

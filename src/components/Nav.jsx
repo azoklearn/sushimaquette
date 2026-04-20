@@ -26,10 +26,14 @@ export default function Nav() {
       className="fixed top-0 left-0 right-0 z-40 flex items-center justify-between px-6 md:px-10 py-5 transition-colors duration-500"
       style={{ backgroundColor: scrolled ? 'rgba(5,5,5,0.72)' : 'transparent', backdropFilter: scrolled ? 'blur(14px)' : 'none' }}
     >
-      <a href="#top" data-cursor className="flex items-baseline gap-3 group">
-        <span className="font-display italic text-xl tracking-tight gold-text">Dar</span>
-        <span className="w-6 h-px bg-gold-500/70 transition-all duration-500 group-hover:w-10" />
-        <span className="font-display text-xl tracking-tight text-bone-50">Sushii</span>
+      <a href="#top" data-cursor className="flex items-center gap-3 group">
+        <img src="/logo.jpg" alt="Sushi Tori" className="w-9 h-9 object-contain rounded-full ring-1 ring-gold-500/30 transition-all duration-500 group-hover:ring-gold-500/80" />
+        <span className="flex items-baseline gap-2">
+          <span className="font-display italic text-xl tracking-tight gold-text">Sushi</span>
+          <span className="w-4 h-px bg-gold-500/70 transition-all duration-500 group-hover:w-8" />
+          <span className="font-display text-xl tracking-tight text-bone-50">Tori</span>
+          <span className="hidden md:inline text-[10px] tracking-widest2 uppercase text-bone-400 pl-1">Noailles</span>
+        </span>
       </a>
 
       <nav className="hidden md:flex items-center gap-10">
@@ -48,7 +52,7 @@ export default function Nav() {
 
       <div className="flex items-center gap-4">
         <span className="hidden md:block text-[10px] tracking-widest2 uppercase text-bone-400">
-          寿司 · Omakase
+          鳥 · Restaurant japonais
         </span>
       </div>
     </motion.header>

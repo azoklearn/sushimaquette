@@ -34,26 +34,26 @@ export default function Events() {
             transition={{ duration: 1, ease: [0.22, 1, 0.36, 1] }}
             className="font-display font-light text-[clamp(42px,7vw,120px)] leading-[0.95] tracking-[-0.03em]"
           >
-            <span className="block">Mariages.</span>
-            <span className="block italic gold-text">Réceptions.</span>
-            <span className="block">Événements privés.</span>
+            <span className="block">Sur place.</span>
+            <span className="block italic gold-text">À emporter.</span>
+            <span className="block">Privatisation.</span>
           </motion.h2>
 
           <div className="mt-14 grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-6">
             {[
               {
-                t: 'Sur mesure',
-                d: 'Menus composés avec vous, en accord avec votre thème, votre lieu et vos invités. Nous travaillons à la pièce pour une qualité irréprochable.',
+                t: 'Le restaurant',
+                d: 'Une salle intimiste, comptoir bois brut et lumière tamisée. Le chef dresse chaque pièce sous vos yeux : une expérience pensée comme un spectacle discret.',
                 n: 'i.',
               },
               {
-                t: 'Service traiteur',
-                d: 'De la mise en bouche à la pièce signature, présentée avec soin sur des supports d\'exception. Un univers visuel pensé pour la photographie.',
+                t: 'À emporter',
+                d: 'Commandez par téléphone ou directement au restaurant. Vos plateaux sont préparés à la minute, emballés avec soin pour préserver la fraîcheur.',
                 n: 'ii.',
               },
               {
-                t: 'Déplacements',
-                d: 'Basé à Blénod-les-PAM, nous nous déplaçons dans tout le Grand Est pour orchestrer votre réception.',
+                t: 'Groupes & privé',
+                d: 'Privatisez la salle pour vos anniversaires, dîners d\'entreprise ou occasions spéciales. Menus dégustation sur demande, jusqu\'à 30 convives.',
                 n: 'iii.',
               },
             ].map((c, i) => (
@@ -75,9 +75,7 @@ export default function Events() {
           </div>
 
           <motion.a
-            href="https://www.instagram.com/dar.sushii/"
-            target="_blank"
-            rel="noopener noreferrer"
+            href="#contact"
             data-cursor
             data-cursor-label="Devis"
             initial={{ opacity: 0 }}
@@ -86,7 +84,7 @@ export default function Events() {
             transition={{ delay: 0.5, duration: 1 }}
             className="group relative mt-16 inline-flex items-center gap-5 pl-7 pr-2 py-2 rounded-full border border-bone-100/25 btn-shine hover:border-gold-500/70 transition-colors"
           >
-            <span className="text-[11px] tracking-widest2 uppercase text-bone-50">Demander un devis</span>
+            <span className="text-[11px] tracking-widest2 uppercase text-bone-50">Réserver une table</span>
             <span className="flex items-center justify-center w-11 h-11 rounded-full bg-gold-500 text-ink-900 transition-transform duration-500 group-hover:rotate-45">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M7 17L17 7M9 7h8v8"/></svg>
             </span>

@@ -29,22 +29,21 @@ export default function Loader() {
         >
           <div className="absolute inset-0 noise opacity-[0.35] mix-blend-overlay pointer-events-none" />
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex flex-col items-center gap-6">
-            <motion.div
+            <motion.img
+              src="/logo.jpg"
+              alt="Sushi Tori"
               initial={{ scale: 0.9, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
               transition={{ duration: 1.2, ease: [0.22, 1, 0.36, 1] }}
-              className="font-jp text-[88px] md:text-[140px] leading-none text-bone-50/90 kanji-shadow"
-              aria-hidden
-            >
-              寿司
-            </motion.div>
+              className="w-28 md:w-40 h-auto object-contain mix-blend-screen"
+            />
             <motion.div
               initial={{ opacity: 0, y: 8 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.3 }}
               className="text-[10px] tracking-widest2 text-bone-400 uppercase"
             >
-              Dar&nbsp;Sushii · Est.&nbsp;MMXXV
+              Sushi&nbsp;Tori · Noailles · 60430
             </motion.div>
           </div>
           <div className="relative z-10 flex items-end gap-3">

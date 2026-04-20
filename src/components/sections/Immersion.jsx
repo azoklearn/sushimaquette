@@ -27,7 +27,7 @@ export default function Immersion() {
     <section ref={ref} className="relative py-32 md:py-48 overflow-hidden">
       <div className="absolute inset-0 grid-luxe opacity-40 pointer-events-none mask-fade-b" />
       <div className="absolute -top-10 left-1/2 -translate-x-1/2 font-jp text-[22vw] text-bone-50/[0.025] select-none pointer-events-none leading-none">
-        極
+        鳥
       </div>
 
       <div className="relative mx-auto max-w-[1400px] px-6 md:px-10 grid grid-cols-12 gap-6">
@@ -52,9 +52,9 @@ export default function Immersion() {
             transition={{ delay: 0.4, duration: 1 }}
             className="mt-10 max-w-xl text-bone-100/70 text-[15px] leading-relaxed text-pretty"
           >
-            Au cœur de la Lorraine, Dar Sushii compose un répertoire contemporain de sushi d'auteur :
-            riz vinaigré à la main, poissons nobles, lames affûtées au matin. Une cuisine précise,
-            sensible, conçue pour les instants qui comptent.
+            Restaurant japonais au cœur de Noailles, Sushi Tori défend un répertoire contemporain
+            de sushi d'auteur : riz vinaigré à la main, poissons nobles, lames affûtées au matin.
+            Une cuisine précise, à déguster sur place ou à emporter.
           </motion.p>
 
           <motion.div
@@ -65,9 +65,9 @@ export default function Immersion() {
             className="mt-14 grid grid-cols-3 gap-6 max-w-lg"
           >
             {[
-              ['08', 'Produits signatures'],
-              ['100%', 'Fait à la commande'],
-              ['1', 'Geste, mille soins'],
+              ['08', 'Pièces par plateau'],
+              ['100%', 'À la commande'],
+              ['鳥', 'Restaurant japonais'],
             ].map(([n, l]) => (
               <div key={l}>
                 <div className="font-display italic text-3xl md:text-4xl gold-text">{n}</div>
@@ -99,12 +99,12 @@ export default function Immersion() {
         <div className="flex animate-marquee whitespace-nowrap py-6 font-display italic text-[clamp(32px,5vw,64px)] text-bone-50/90">
           {Array.from({ length: 2 }).map((_, idx) => (
             <div key={idx} className="flex items-center gap-10 pr-10">
-              <span>Omakase</span><span className="text-gold-500">✦</span>
+              <span>Noailles</span><span className="text-gold-500">✦</span>
               <span className="text-bone-400">précision</span><span className="text-gold-500">✦</span>
               <span>tradition</span><span className="text-gold-500">✦</span>
               <span className="text-bone-400">modernité</span><span className="text-gold-500">✦</span>
-              <span>grand est</span><span className="text-gold-500">✦</span>
-              <span className="text-bone-400">sur mesure</span><span className="text-gold-500">✦</span>
+              <span>sushi d'auteur</span><span className="text-gold-500">✦</span>
+              <span className="text-bone-400">à la commande</span><span className="text-gold-500">✦</span>
             </div>
           ))}
         </div>
